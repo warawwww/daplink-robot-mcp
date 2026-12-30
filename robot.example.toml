@@ -1,0 +1,13 @@
+# Copy this template to robot.local.toml. Paths are relative to the config file.
+elf_root = "firmware"
+switch = "dap.exe"
+# serial = "YOUR_PROBE_SERIAL"
+
+# Examples only. Use the actual radio IDs shown by 'robot-dap --live probes'.
+# Map each ID to an ELF filename stem or use "auto" for unique flash matching.
+[routes]
+"fe120011" = "cart"
+
+# Optional. Each key is a recording name, with exact paths from the board's DWARF.
+[presets.cart]
+motion = ["DRIVE.speed_rpm", "DRIVE.torque", "COUNT"]
